@@ -1,0 +1,191 @@
+[
+  {
+    "incident_id": "AMB-20261208-151851",
+    "timestamp": "2026-12-08 15:18:51",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-151851",
+    "timestamp": "2026-12-08 15:18:51",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-151851",
+    "timestamp": "2026-12-08 15:18:51",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  },
+  {
+    "incident_id": "AMB-20261208-151843",
+    "timestamp": "2026-12-08 15:18:43",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-151843",
+    "timestamp": "2026-12-08 15:18:43",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-151843",
+    "timestamp": "2026-12-08 15:18:43",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  },
+  {
+    "incident_id": "AMB-20261208-151842",
+    "timestamp": "2026-12-08 15:18:42",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-151842",
+    "timestamp": "2026-12-08 15:18:42",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-151842",
+    "timestamp": "2026-12-08 15:18:42",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  },
+  {
+    "incident_id": "AMB-20261208-151818",
+    "timestamp": "2026-12-08 15:18:18",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-151818",
+    "timestamp": "2026-12-08 15:18:18",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-151818",
+    "timestamp": "2026-12-08 15:18:18",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  },
+  {
+    "incident_id": "AMB-20261208-151816",
+    "timestamp": "2026-12-08 15:18:16",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-151816",
+    "timestamp": "2026-12-08 15:18:16",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-151816",
+    "timestamp": "2026-12-08 15:18:16",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  },
+  {
+    "incident_id": "AMB-20261208-151709",
+    "timestamp": "2026-12-08 15:17:09",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-151709",
+    "timestamp": "2026-12-08 15:17:09",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-151709",
+    "timestamp": "2026-12-08 15:17:09",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  },
+  {
+    "incident_id": "AMB-20261208-150656",
+    "timestamp": "2026-12-08 15:06:56",
+    "recipient": "Traffic Control Room",
+    "channel": "Dashboard + Siren Alert",
+    "lane": "North",
+    "message": "EMERGENCY PRIORITY: 1 ambulance(s) detected on North Lane (confidence 0.77, source: 1000198134.jpg). Action: EMERGENCY GREEN on North Lane (15s); Cross-lanes RED",
+    "status": "Delivered"
+  },
+  {
+    "incident_id": "AMB-20261208-150656",
+    "timestamp": "2026-12-08 15:06:56",
+    "recipient": "North Junction Signal Unit",
+    "channel": "Signal Preemption Controller",
+    "lane": "North",
+    "message": "Switch North Lane to EMERGENCY GREEN; hold cross-lanes RED.",
+    "status": "Executed"
+  },
+  {
+    "incident_id": "AMB-20261208-150656",
+    "timestamp": "2026-12-08 15:06:56",
+    "recipient": "Hospital ER & Dispatch",
+    "channel": "Simulated SMS/Push",
+    "lane": "North",
+    "message": "Incoming ambulance cleared via North Lane corridor.",
+    "status": "Simulated (Local Dashboard)"
+  }
+]

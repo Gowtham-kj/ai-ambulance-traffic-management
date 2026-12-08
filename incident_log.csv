@@ -1,0 +1,8 @@
+incident_id,timestamp,lane,source,ambulance_count,confidence,signal_action,notification_status
+AMB-20261208-150656,2026-12-08 15:06:56,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
+AMB-20261208-151709,2026-12-08 15:17:09,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
+AMB-20261208-151816,2026-12-08 15:18:16,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
+AMB-20261208-151818,2026-12-08 15:18:18,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
+AMB-20261208-151842,2026-12-08 15:18:42,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
+AMB-20261208-151843,2026-12-08 15:18:43,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
+AMB-20261208-151851,2026-12-08 15:18:51,North,1000198134.jpg,1,0.7667,EMERGENCY GREEN on North Lane (15s); Cross-lanes RED,Simulated (Local Dashboard)
